@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Amesha Meta 静态广告在线预览中心</title>
+<style>
+  :root { --bg:#0c0d10; --card:#151821; --border:#2a2f3d; --gold:#e5bc65; --blue:#56a3ff; --text:#f3f5f9; --muted:#9aa3b2; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:28px;
+    background:radial-gradient(circle at 20% 20%, #1a1d28 0%, #0b0c10 65%); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  .wrap { max-width:960px; width:100%; }
+  .badge { display:inline-block; font-size:12px; font-weight:700; letter-spacing:1.6px; color:var(--gold);
+    background:rgba(229,188,101,.14); border:1px solid rgba(229,188,101,.4); padding:5px 12px; border-radius:999px; margin-bottom:14px; }
+  h1 { margin:0 0 8px; font-size:28px; }
+  .sub { color:var(--muted); margin:0 0 28px; font-size:14.5px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; }
+  .card {
+    text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border);
+    border-radius:18px; padding:26px; display:flex; flex-direction:column; gap:12px; transition:.18s;
+  }
+  .card:hover { transform:translateY(-3px); border-color:var(--gold); box-shadow:0 16px 40px rgba(0,0,0,.45); }
+  .card.blue:hover { border-color:var(--blue); }
+  .kicker { font-size:12px; font-weight:800; letter-spacing:1.2px; color:var(--gold); }
+  .card.blue .kicker { color:var(--blue); }
+  .title { font-size:21px; font-weight:800; }
+  .desc { font-size:13.5px; color:#c8d0de; line-height:1.6; flex:1; }
+  .pills { display:flex; flex-wrap:wrap; gap:6px; }
+  .pill { font-size:12px; padding:3px 10px; border-radius:999px; background:#1e222f; border:1px solid #2e3446; color:#dbe2ef; }
+  .cta { margin-top:6px; font-weight:700; font-size:14px; color:var(--gold); }
+  .card.blue .cta { color:var(--blue); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">AMESHA CREATIVE STUDIO · LIVE PREVIEW</div>
+    <h1>Amesha Meta 静态广告在线预览中心</h1>
+    <p class="sub">Amesha 内部专属云端预览 · 4:5 可直投成品选片看板 &amp; 488 张竞品纯静态图灵感库（已剔除视频）</p>
+    <div class="grid">
+      <a class="card" href="/ads/">
+        <div class="kicker">READY TO LAUNCH · 36 ASSETS</div>
+        <div class="title">36 张成品静图选片看板</div>
+        <div class="desc">包含 12 张 AI 爆款换品精品（R1–R6 / E1–E6）+ 24 张极速工厂实拍精品（F-R01–F-E12），支持点击放大与一键勾选编号。</div>
+        <div class="pills">
+          <span class="pill">金发晶 18 张</span>
+          <span class="pill">蓝磷灰石邪眼 18 张</span>
+          <span class="pill">1080×1350 (4:5)</span>
+        </div>
+        <div class="cta">进入成品选片看板 →</div>
+      </a>
+      <a class="card blue" href="/library/">
+        <div class="kicker">META AD LIBRARY · 488 STATIC ADS</div>
+        <div class="title">488 张竞品纯静态图灵感库</div>
+        <div class="desc">US 在投高纯度珠宝/水晶静态图，按投放天数（最高 912 天常青）、赛道、钩子分类筛选，本地 485 张高清原图秒开，支持复制英文文案与直达原广告。</div>
+        <div class="pills">
+          <span class="pill">金发晶/招财 128</span>
+          <span class="pill">邪眼/护身 193</span>
+          <span class="pill">S级常青 108</span>
+        </div>
+        <div class="cta">进入竞品灵感库 →</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
